@@ -101,5 +101,5 @@ def escolher_arquivo():
 
 if __name__ == "__main__":
     root = tk.Tk()
-    root.withdraw()  # esconde janela principal
+    root.withdraw()
     escolher_arquivo()
