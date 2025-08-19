@@ -1,0 +1,5 @@
+numpy-stl
+numpy
+trimesh
+matplotlib
+tk
