@@ -56,7 +56,7 @@ pip install -r requirements.txt
 
 Execute o script principal:
 ```bash
-python medir_stl_gui.py
+python main.py
 ```
 
 Escolha o arquivo STL na janela que será aberta.
